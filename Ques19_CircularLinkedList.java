@@ -1,0 +1,1 @@
+A circular linked list program creates a list where the last node points back to the first node, forming a circular structure. The program allows traversal starting from any node and displays the data of all nodes, demonstrating how circular linked lists can efficiently manage continuous sequences of data
